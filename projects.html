@@ -360,9 +360,13 @@ layout: null
 
       /* 모바일: 글씨를 사진 위에 겹치지 않고 사진 바로 위에 배치 */
       .project-overlay {
-        position: static !important;
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        z-index: 2 !important;
         max-width: none !important;
-        padding: 0 0 6px !important;
+        padding: 0 !important;
+        margin-bottom: -22px !important;
       }
 
       .project-overlay::before {
