@@ -462,6 +462,13 @@
         text-align: center; justify-content: center; align-items: flex-start;
       }
       .cat-sub { font-size: 10px; letter-spacing: 0.04em; color: #888; text-align: center; line-height: 1.5; }
+
+      /* 모바일: 섹션을 화면 한 칸(100vh)에 고정하지 않고 내용 높이에 맞춰, 섹션 사이 빈 공간을 절반 정도로 */
+      body { scroll-snap-type: none; }
+      section { height: auto; min-height: 0; padding: 80px 0; }
+      #about-intro { padding-top: 150px; padding-bottom: 150px; }
+      #about-contact { padding-top: 0; }
+      .who-container, .what-container, .contact-container { height: auto; }
     }
   </style>
 
