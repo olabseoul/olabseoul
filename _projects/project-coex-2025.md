@@ -3,7 +3,7 @@ slug: coex
 title: 축[Axis]
 year: "2025"
 type: MEDIA ART
-hero: /images/coex-1-80.jpg
+hero: /images/axis-80.jpg
 details:
   - /images/project_detail_coex_01.png
 overview: >
