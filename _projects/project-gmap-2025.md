@@ -10,7 +10,7 @@ details:
   - "/images/project_detail_gmap_01.png"
 listed: true
 order: 50
-thumb: "/images/projects_gmap_2025.png"
+thumb: "/images/thumb_gmap-2025.jpg"
 list_en: "DEMO, Media Art Platform, 2025"
 list_ko: "광주 G-MAP DEMO"
 overview: |

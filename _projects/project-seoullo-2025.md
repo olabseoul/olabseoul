@@ -10,7 +10,7 @@ details:
   - "/images/project_detail_seoullo_01.png"
 listed: true
 order: 30
-thumb: "/images/projects_seoullo_2025.png"
+thumb: "/images/thumb_seoullo-2025.jpg"
 list_en: "Seoul, Seoullo Media Canvas, 2025"
 list_ko: "2025 서울로미디어캔버스 네이처프로젝트"
 overview: |

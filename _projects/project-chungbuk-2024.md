@@ -10,7 +10,7 @@ details:
   - "/images/project_detail_chungbuk_01.png"
 listed: true
 order: 10
-thumb: "/images/projects_chungbuk_2024.png"
+thumb: "/images/thumb_chungbuk-2024.jpg"
 list_en: "Chungbuk, Chungbuk Provincial Government, 2024"
 list_ko: "2024 충청북도청 미디어파사드"
 overview: |

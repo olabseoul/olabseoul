@@ -11,7 +11,7 @@ details:
   - "/images/project_detail_chungbuk_2025_02.png"
 listed: true
 order: 20
-thumb: "/images/projects_chungbuk_2025_000.png"
+thumb: "/images/thumb_chungbuk-2025.jpg"
 list_en: "Chungbuk, Chungbuk Provincial Government, 2025"
 list_ko: "2025 충청북도청 미디어파사드"
 overview: |

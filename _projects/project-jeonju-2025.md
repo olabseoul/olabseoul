@@ -10,7 +10,7 @@ details:
   - "/images/project_detail_jeonju_01.png"
 listed: false
 order: 0
-thumb: "/images/projects_jeonju_2025.png"
+thumb: "/images/thumb_jeonju-2025.jpg"
 list_en: ""
 list_ko: ""
 overview: |

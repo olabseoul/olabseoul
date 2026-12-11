@@ -10,7 +10,7 @@ details:
   - "/images/project_detail_gugak.png"
 listed: true
 order: 60
-thumb: "/images/projects_GugakONcheon_2026.png"
+thumb: "/images/thumb_gugak-2026.jpg"
 list_en: "Chungju, [Chungju Bonsaek; Gugak ONcheon], 2026"
 list_ko: "2026 충주시 [충주본색; 국악ON천]미디어파사드"
 overview: |

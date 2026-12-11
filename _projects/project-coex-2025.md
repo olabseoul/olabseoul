@@ -10,7 +10,7 @@ details:
   - "/images/project_detail_coex_01.png"
 listed: true
 order: 40
-thumb: "/images/projects_coex_2025.png"
+thumb: "/images/thumb_coex-2025.jpg"
 list_en: "DEMO, 축[Axis], 2025"
 list_ko: "-"
 overview: |
