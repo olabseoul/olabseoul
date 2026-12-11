@@ -437,7 +437,17 @@
       .copyright { margin-top: 8px !important; font-size: 11px !important; text-align: left !important; }
     }
 
-	</style>
+	/* 모바일: 설명 문단의 강제 줄바꿈을 없애 화면 폭에 맞춰 자연스럽게 흐르도록 */
+    @media (max-width: 768px) {
+      .intro-text-box p br,
+      .who-desc br,
+      .what-box p br { display: none; }
+      .intro-text-box p,
+      .who-desc,
+      .what-box p { word-break: keep-all; }
+    }
+  </style>
+
 </head>
 
 <body>
