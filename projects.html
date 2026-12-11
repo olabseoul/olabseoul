@@ -351,9 +351,13 @@ layout: null
         background: transparent !important;
       }
 
+      /* 모바일: 썸네일을 같은 비율로 맞춰 위아래 검은 여백을 잘라냄 (어떤 사진이든 글씨와 안 겹치게) */
       .project-thumb img {
         width: 100% !important;
         height: auto !important;
+        aspect-ratio: 3.4 / 1 !important;
+        object-fit: cover !important;
+        object-position: center !important;
         transform: none !important;
         opacity: 1 !important;
       }
@@ -366,7 +370,7 @@ layout: null
         z-index: 2 !important;
         max-width: none !important;
         padding: 0 !important;
-        margin-bottom: -22px !important;
+        margin-bottom: 10px !important;
       }
 
       .project-overlay::before {
