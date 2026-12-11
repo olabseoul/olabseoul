@@ -1,0 +1,79 @@
+# Pages CMS 관리자 화면 설정 (https://app.pagescms.org)
+media:
+  input: images
+  output: /images
+  extensions: [jpg, jpeg, png, webp, gif]
+  maxsize: 5MB
+
+content:
+  - name: projects
+    label: 프로젝트
+    type: collection
+    path: _projects
+    filename: "project-{fields.slug}-{fields.date}.md"
+    view:
+      primary: title
+      fields: [title, date, listed, order]
+      sort: [order, date, title]
+      default:
+        sort: order
+        order: desc
+    fields:
+      - name: slug
+        label: 주소용 영문 이름
+        type: string
+        required: true
+        description: "영문 소문자·숫자·-만 써 주세요. 페이지 주소가 됩니다. 예) gmap → olabseoul.co.kr/project-gmap-2025.html (처음 만들 때만 정하고 이후엔 바꾸지 마세요. QR·링크가 깨질 수 있어요)"
+      - name: title
+        label: 제목
+        type: string
+        required: true
+      - name: client
+        label: CLIENT
+        type: string
+        description: 비워두면 '-' 로 표시돼요
+      - name: date
+        label: DATE (연도)
+        type: string
+        required: true
+        description: 예) 2026
+      - name: type
+        label: TYPE
+        type: string
+        description: 예) MEDIA FACADE, MEDIA ART
+      - name: youtube
+        label: 유튜브 링크
+        type: string
+        description: 유튜브 주소를 그대로 붙여넣으세요. 비워두면 영상 칸이 숨겨져요
+      - name: hero
+        label: 대표 이미지 (상세 페이지 상단)
+        type: image
+      - name: details
+        label: 상세 이미지 (위에서부터 순서대로)
+        type: image
+        list: true
+        description: 여러 장 추가하고 순서를 드래그로 바꿀 수 있어요. 가로 2000px 이하로 줄여서 올려 주세요
+      - name: overview
+        label: PROJECT OVERVIEW (설명)
+        type: text
+        description: 줄바꿈은 입력한 그대로 페이지에 반영돼요
+      - name: listed
+        label: 프로젝트 목록에 보이기
+        type: boolean
+        default: true
+      - name: order
+        label: 목록 순서
+        type: number
+        default: 100
+        description: 숫자가 클수록 목록 위쪽에 보여요. 현재 국악ON천이 60이니, 새 프로젝트를 맨 위에 두려면 그보다 큰 숫자를 넣으세요
+      - name: thumb
+        label: 목록 썸네일 이미지
+        type: image
+        description: 프로젝트 목록(PROJECTS 페이지)에 보이는 이미지
+      - name: list_en
+        label: 목록 문구 (영문 윗줄)
+        type: string
+        description: 예) Chungju, [Chungju Bonsaek; Gugak ONcheon], 2026
+      - name: list_ko
+        label: 목록 문구 (한글 아랫줄)
+        type: string

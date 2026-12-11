@@ -1,0 +1,17 @@
+# OLAB 사이트 설정 (Jekyll / GitHub Pages)
+collections:
+  projects:
+    output: true
+    permalink: /:name.html
+
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+
+exclude:
+  - .DS_Store
+  - "**/.DS_Store"
+  - README.md

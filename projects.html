@@ -1,3 +1,6 @@
+---
+# 목록은 _projects 폴더의 프로젝트들로 자동 생성됩니다.
+---
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -493,74 +496,19 @@
       <h1 class="page-title">PROJECTS</h1>
 
       <div class="project-list">
+        {%- assign items = site.projects | where: "listed", true | sort: "order" | reverse -%}
+        {%- for p in items %}
 
-        <!-- 1 -->
-        <a class="project-item" href="project-gugak-2026.html">
+        <a class="project-item" href="{{ p.url | remove_first: '/' }}">
           <div class="project-thumb">
             <div class="project-overlay">
-              <div class="meta-top">Chungju, [Chungju Bonsaek; Gugak ONcheon], 2026</div>
-              <div class="meta-sub">2026 충주시 [충주본색; 국악ON천]미디어파사드</div>
+              <div class="meta-top">{{ p.list_en }}</div>
+              <div class="meta-sub">{{ p.list_ko }}</div>
             </div>
-            <img src="images/projects_GugakONcheon_2026.png" alt="GugakONcheon 2026" />
+            <img src="{{ p.thumb }}" alt="{{ p.title | escape }}" />
           </div>
         </a>
-
-        <!-- 2 -->
-        <a class="project-item" href="project-gmap-2025.html">
-          <div class="project-thumb">
-            <div class="project-overlay">
-              <div class="meta-top">DEMO, Media Art Platform, 2025</div>
-              <div class="meta-sub">광주 G-MAP DEMO</div>
-            </div>
-            <img src="images/projects_gmap_2025.png" alt="GMAP 2025" />
-          </div>
-        </a>
-
-        <!-- 3 -->
-        <a class="project-item" href="project-coex-2025.html">
-          <div class="project-thumb">
-            <div class="project-overlay">
-              <div class="meta-top">DEMO, 축[Axis], 2025</div>
-              <div class="meta-sub">-</div>
-            </div>
-            <img src="images/projects_coex_2025.png" alt="Coex 2025" />
-          </div>
-        </a>
-
-       
-
-        <!-- 5 -->
-        <a class="project-item" href="project-seoullo-2025.html">
-          <div class="project-thumb">
-            <div class="project-overlay">
-              <div class="meta-top">Seoul, Seoullo Media Canvas, 2025</div>
-              <div class="meta-sub">2025 서울로미디어캔버스 네이처프로젝트</div>
-            </div>
-            <img src="images/projects_seoullo_2025.png" alt="Seoullo 2025" />
-          </div>
-        </a>
-
-        <!-- 6 -->
-        <a class="project-item" href="project-chungbuk-2025.html">
-          <div class="project-thumb">
-            <div class="project-overlay">
-              <div class="meta-top">Chungbuk, Chungbuk Provincial Government, 2025</div>
-              <div class="meta-sub">2025 충청북도청 미디어파사드</div>
-            </div>
-            <img src="images/projects_chungbuk_2025_000.png" alt="Chungbuk 2025" />
-          </div>
-        </a>
-
-        <!-- 7 -->
-        <a class="project-item" href="project-chungbuk-2024.html">
-          <div class="project-thumb">
-            <div class="project-overlay">
-              <div class="meta-top">Chungbuk, Chungbuk Provincial Government, 2024</div>
-              <div class="meta-sub">2024 충청북도청 미디어파사드</div>
-            </div>
-            <img src="images/projects_chungbuk_2024.png" alt="Chungbuk 2024" />
-          </div>
-        </a>
+        {%- endfor %}
 
       </div>
     </div>
