@@ -17,7 +17,7 @@ overview: >-
   4면 LED 공간과 3D 아나몰픽 기법을 활용하여 관객이 서사 속 공간을 직접 경험할 수 있도록 연출하였다.
 listed: true
 order: 90
-thumb: /images/아트보드 14-80.jpg
+thumb: /images/아트보드 14-80-1.jpg
 list_en: Jeonju, [Palbok Art Factory D-CUBE], 2026
 list_ko: "2026 전주팔복예술공장 D-CUBE [실감지향: 모이고연결되는]"
 ---
