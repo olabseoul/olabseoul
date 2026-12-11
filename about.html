@@ -449,6 +449,19 @@
       /* 모바일 WHAT WE DO: 제목과 본문을 붙여서 화면 가운데에 함께 배치 */
       .what-container { justify-content: center; }
       .what-content-area { flex: none; margin-top: 36px; }
+
+      /* 모바일 WHO WE ARE: 배경 도형 이미지 숨기고, 분야 3개를 PC처럼 가로 3칸(제목 위 / 설명 아래)으로 */
+      #about-who .bg-img { display: none; }
+      .who-container { justify-content: center; gap: 56px; }
+      .who-desc { word-break: keep-all; }
+      .who-categories { flex-direction: row; }
+      .who-cat { padding: 0 4px; border-bottom: none; }
+      .cat-inner { flex-direction: column; align-items: center; }
+      .cat-title {
+        font-size: 15px; min-height: 40px; margin-bottom: 10px; line-height: 1.25;
+        text-align: center; justify-content: center;
+      }
+      .cat-sub { font-size: 10px; letter-spacing: 0.04em; color: #888; text-align: center; line-height: 1.5; }
     }
   </style>
 
