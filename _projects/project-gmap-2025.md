@@ -22,7 +22,7 @@ overview: >
   이를 통해 단순한 시각적 경험을 넘어 도시 미관 개선과 홍보 효과를 통한 지역 활성화를 목표하는 프로젝트이다.
 listed: true
 order: 50
-thumb: /images/gmap-80.jpg
+thumb: /images/mapg-80.jpg
 list_en: DEMO, Media Art Platform, 2025
 list_ko: 광주 G-MAP DEMO
 ---
