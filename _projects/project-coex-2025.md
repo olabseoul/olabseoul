@@ -2,7 +2,7 @@
 slug: "coex"
 title: "축[Axis]"
 client: ""
-date: "2025"
+year: "2025"
 type: "MEDIA ART"
 youtube: ""
 hero: "/images/projects_coex_2025.png"

@@ -2,7 +2,7 @@
 slug: "chungbuk"
 title: "2025 충청북도 미디어파사드"
 client: "충청북도청"
-date: "2025"
+year: "2025"
 type: "MEDIA FACADE"
 youtube: ""
 hero: "/images/projects_chungbuk_2025_1.png"

@@ -2,7 +2,7 @@
 slug: "gmap"
 title: "광주 G-MAP DEMO"
 client: ""
-date: "2025"
+year: "2025"
 type: "MEDIA ART"
 youtube: ""
 hero: "/images/projects_gmap_2025.png"

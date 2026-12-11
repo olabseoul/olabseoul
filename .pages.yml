@@ -10,11 +10,11 @@ content:
     label: 프로젝트
     type: collection
     path: _projects
-    filename: "project-{fields.slug}-{fields.date}.md"
+    filename: "project-{fields.slug}-{fields.year}.md"
     view:
       primary: title
-      fields: [title, date, listed, order]
-      sort: [order, date, title]
+      fields: [title, year, listed, order]
+      sort: [order, year, title]
       default:
         sort: order
         order: desc
@@ -32,7 +32,7 @@ content:
         label: CLIENT
         type: string
         description: 비워두면 '-' 로 표시돼요
-      - name: date
+      - name: year
         label: DATE (연도)
         type: string
         required: true

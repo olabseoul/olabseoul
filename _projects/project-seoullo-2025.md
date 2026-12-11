@@ -2,7 +2,7 @@
 slug: "seoullo"
 title: "2025 서울로미디어캔버스 'NATURE PROJECT'"
 client: "서울시"
-date: "2025"
+year: "2025"
 type: "MEDIA FACADE"
 youtube: ""
 hero: "/images/projects_seoullo_2025_1.png"

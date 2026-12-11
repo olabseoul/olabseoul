@@ -2,7 +2,7 @@
 slug: "jeonju"
 title: "전주시 팔복예술공장 DEMO"
 client: ""
-date: "2025"
+year: "2025"
 type: "MEDIA ART"
 youtube: ""
 hero: "/images/projects_jeonju_2025.png"

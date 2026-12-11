@@ -2,7 +2,7 @@
 slug: "gugak"
 title: "충주시 [충주본색; 국악ON천] 미디어파사드"
 client: "충주시문화관광재단"
-date: "2026"
+year: "2026"
 type: "MEDIA FACADE"
 youtube: ""
 hero: "/images/projects_GugakONcheon_2026.png"

@@ -2,7 +2,7 @@
 slug: "chungbuk"
 title: "2024 충청북도 미디어파사드 '충BOOK!그리고,'"
 client: "충청북도청"
-date: "2024"
+year: "2024"
 type: "MEDIA FACADE"
 youtube: ""
 hero: "/images/projects_chungbuk_2024.png"
