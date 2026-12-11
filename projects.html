@@ -348,6 +348,7 @@ layout: null
 
       .project-thumb {
         border-radius: 10px !important;
+        background: transparent !important;
       }
 
       .project-thumb img {
@@ -357,16 +358,15 @@ layout: null
         opacity: 1 !important;
       }
 
+      /* 모바일: 글씨를 사진 위에 겹치지 않고 사진 바로 위에 배치 */
       .project-overlay {
-        top: 12px !important;
-        left: 12px !important;
-        right: 12px !important;
+        position: static !important;
         max-width: none !important;
+        padding: 0 0 6px !important;
       }
 
       .project-overlay::before {
-        inset: -14px -14px -14px -14px !important;
-        background: linear-gradient(180deg, rgba(0,0,0,0.70) 0%, rgba(0,0,0,0.0) 75%) !important;
+        content: none !important;
       }
 
       .project-overlay .meta-top {
