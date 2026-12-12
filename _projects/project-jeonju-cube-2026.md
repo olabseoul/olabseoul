@@ -1,12 +1,14 @@
 ---
 slug: jeonju-cube
 title: "2026 전주팔복예술공장 D-CUBE 실감지향: 모이고연결되는"
-title_en: "2026 JEONJUPALBOK D-CUBE"
+title_en: >-
+  2026 JEONJU Palbok Arts Factory D-CUBE — Toward Immersion: Gathering and
+  Connecting
 client: 전주문화재단
 year: "2026"
-type: 미디어아트
-place: "전주팔복예술공장 D-CUBE"
-runtime: "9분"
+type: LED MEDIA WALL
+place: 전주팔복예술공장 D-CUBE
+runtime: 9분
 youtube: https://youtu.be/df6MRSsQlxU
 hero: /images/아트보드 12-80.jpg
 details:
