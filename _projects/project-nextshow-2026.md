@@ -4,7 +4,7 @@ title: 2026 THE NEXT SHOW 융복합 문화콘텐츠  ‘소리로 지은 숲’
 client: 충주시관광문화재단, 우륵 가야금 연주단
 year: "2026"
 type: MEDIA ART
-hero: /images/ugayeon2-80.jpg
+hero: /images/ugayeon4-80.jpg
 details:
   - /images/ugayeon-80.jpg
 overview: >-
