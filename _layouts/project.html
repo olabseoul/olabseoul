@@ -121,16 +121,7 @@
       margin-bottom: clamp(14px, 1.4vw, 22px);
     }
 
-    /* 영문 제목 + 한 줄 캡션 (항목 이름 없이 가운데점으로 연결) */
-    .detail-title-en {
-      margin: calc(-1 * clamp(6px, 0.8vw, 12px)) 0 clamp(14px, 1.4vw, 20px);
-      color: rgba(255,255,255,0.45);
-      font-size: clamp(12px, 1vw, 15px);
-      font-weight: 500;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-
+    /* 한 줄 캡션 (항목 이름 없이 가운데점으로 연결) */
     .caption {
       margin-bottom: clamp(30px, 3.4vw, 52px);
       color: rgba(255,255,255,0.85);
@@ -354,7 +345,6 @@
         font-size: 26px !important;
         line-height: 1.25 !important;
       }
-      .detail-title-en { font-size: 11px !important; }
       .caption { margin-bottom: 22px !important; font-size: 12px !important; }
       .overview {
         grid-template-columns: 1fr !important;
@@ -471,9 +461,6 @@
       <div class="detail-header">
         <h1 class="detail-title">{{ page.title }}</h1>
 
-        {%- if page.title_en and page.title_en != "" %}
-        <p class="detail-title-en">{{ page.title_en }}</p>
-        {%- endif %}
 
         {%- capture cap_raw -%}
           {%- if page.client and page.client != "" -%}{{ page.client }}§{%- endif -%}

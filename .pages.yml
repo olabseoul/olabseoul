@@ -28,10 +28,6 @@ content:
         label: 제목
         type: string
         required: true
-      - name: title_en
-        label: 영문 제목
-        type: string
-        description: 제목 아래 회색 작은 글씨로 나와요 (대문자로 표시). 비워두면 안 나와요
       - name: client
         label: 클라이언트
         type: string

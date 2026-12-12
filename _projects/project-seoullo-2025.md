@@ -1,7 +1,6 @@
 ---
 slug: seoullo
 title: 2025 서울로미디어캔버스 'NATURE PROJECT'
-title_en: 2025 Seoullo Media Canvas — NATURE PROJECT
 client: 서울시
 year: "2025"
 type: LED MEDAI WALL

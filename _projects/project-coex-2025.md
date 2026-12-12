@@ -1,7 +1,6 @@
 ---
 slug: coex
 title: 축[Axis]
-title_en: Axis DEMO
 year: "2025"
 type: MEDIA ART
 runtime: 1분

@@ -1,7 +1,6 @@
 ---
 slug: nextshow
 title: 2026 THE NEXT SHOW 융복합 문화콘텐츠  ‘소리로 지은 숲’
-title_en: 2026 THE NEXT SHOW — A Forest Built of Sound
 client: 충주시관광문화재단, 우륵가야금연주단
 year: "2026"
 type: MEDIA ART
