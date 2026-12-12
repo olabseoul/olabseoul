@@ -1,9 +1,12 @@
 ---
 slug: gugak
 title: 충주시 [충주본색; 국악ON천] 미디어파사드
+title_en: "Chungju Media FaCade — Chungju Bonsaek : Gugak ONcheon"
 client: 충주시문화관광재단
 year: "2026"
 type: MEDIA FACADE
+place: 충주시탄금공원
+runtime: 5분
 hero: /images/projects_GugakONcheon_2026.png
 details:
   - /images/project_detail_gugak.png
