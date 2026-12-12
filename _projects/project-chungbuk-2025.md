@@ -1,9 +1,12 @@
 ---
 slug: chungbuk
 title: 2025 충청북도 미디어파사드
+title_en: 2025 Chungcheongbuk-do Media FaCade
 client: 충청북도청
 year: "2025"
 type: MEDIA FACADE
+place: 충청북도청 본관
+runtime: 3분
 hero: /images/projects_chungbuk_2025_1.png
 details:
   - /images/project_detail_chungbuk_2025_01.png
