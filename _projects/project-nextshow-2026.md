@@ -1,9 +1,12 @@
 ---
 slug: nextshow
 title: 2026 THE NEXT SHOW 융복합 문화콘텐츠  ‘소리로 지은 숲’
-client: 충주시관광문화재단, 우륵 가야금 연주단
+title_en: 2026 THE NEXT SHOW — A Forest Built of Sound
+client: 충주시관광문화재단, 우륵가야금연주단
 year: "2026"
 type: MEDIA ART
+place: 충주 관아골 아트뱅크
+runtime: 30분
 hero: /images/ugayeon4-80.jpg
 details:
   - /images/ugayeon5-80.jpg
