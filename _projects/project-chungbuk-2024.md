@@ -1,9 +1,12 @@
 ---
 slug: chungbuk
 title: 2024 충청북도 미디어파사드 '충BOOK!그리고,'
+title_en: 2024 Chungcheongbuk-do Media FaCade — ChungBOOK! And,
 client: 충청북도청
 year: "2024"
 type: MEDIA FACADE
+place: 충북도청 본관
+runtime: 6분
 hero: /images/projects_chungbuk_2024.png
 details:
   - /images/project_detail_chungbuk_01.png
