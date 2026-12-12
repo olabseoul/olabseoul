@@ -1,8 +1,11 @@
 ---
 slug: gmap
 title: 광주 G-MAP DEMO
+title_en: Gwangju G-MAP DEMO
 year: "2025"
 type: MEDIA ART
+place: G-MAP
+runtime: 4분
 hero: /images/projects_gmap_2025.png
 details:
   - /images/project_detail_gmap_01.png
