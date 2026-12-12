@@ -121,34 +121,30 @@
       margin-bottom: clamp(14px, 1.4vw, 22px);
     }
 
-    .meta-row {
-      display: flex;
-      gap: clamp(18px, 2.8vw, 42px);
-      flex-wrap: wrap;
-      align-items: center;
+    /* 영문 제목 + 한 줄 캡션 (항목 이름 없이 가운데점으로 연결) */
+    .detail-title-en {
+      margin: calc(-1 * clamp(6px, 0.8vw, 12px)) 0 clamp(14px, 1.4vw, 20px);
+      color: rgba(255,255,255,0.45);
+      font-size: clamp(12px, 1vw, 15px);
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .caption {
       margin-bottom: clamp(30px, 3.4vw, 52px);
-      color: rgba(255,255,255,0.72);
+      color: rgba(255,255,255,0.85);
       font-size: clamp(12px, 1vw, 15px);
       letter-spacing: 0.02em;
+      line-height: 1.6;
+      word-break: keep-all;
     }
 
-    .meta-item {
-      display: inline-flex;
-      gap: 10px;
-      align-items: baseline;
-      white-space: nowrap;
-    }
+    .caption .ci { white-space: nowrap; }
 
-    .meta-label {
-      color: rgba(255,255,255,0.55);
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      font-size: clamp(11px, 0.9vw, 13px);
-    }
-
-    .meta-value {
-      color: rgba(255,255,255,0.85);
-      font-weight: 400;
+    .caption .dot {
+      margin: 0 0.55em;
+      color: rgba(255,255,255,0.4);
     }
 
     /* ---------- THUMB IMAGE ---------- */
@@ -358,12 +354,8 @@
         font-size: 26px !important;
         line-height: 1.25 !important;
       }
-      .meta-row {
-        gap: 10px 16px !important;
-        margin-bottom: 22px !important;
-        font-size: 12px !important;
-      }
-      .meta-label { font-size: 11px !important; }
+      .detail-title-en { font-size: 11px !important; }
+      .caption { margin-bottom: 22px !important; font-size: 12px !important; }
       .overview {
         grid-template-columns: 1fr !important;
         column-gap: 0 !important;
@@ -479,20 +471,19 @@
       <div class="detail-header">
         <h1 class="detail-title">{{ page.title }}</h1>
 
-        <div class="meta-row">
-          <div class="meta-item">
-            <span class="meta-label">CLIENT</span>
-            <span class="meta-value">{% if page.client and page.client != "" %}{{ page.client }}{% else %} - {% endif %}</span>
-          </div>
-          <div class="meta-item">
-            <span class="meta-label">DATE</span>
-            <span class="meta-value">{{ page.year }}</span>
-          </div>
-          <div class="meta-item">
-            <span class="meta-label">TYPE</span>
-            <span class="meta-value">{{ page.type }}</span>
-          </div>
-        </div>
+        {%- if page.title_en and page.title_en != "" %}
+        <p class="detail-title-en">{{ page.title_en }}</p>
+        {%- endif %}
+
+        {%- capture cap_raw -%}
+          {%- if page.client and page.client != "" -%}{{ page.client }}§{%- endif -%}
+          {%- if page.year and page.year != "" -%}{{ page.year }}§{%- endif -%}
+          {%- if page.place and page.place != "" -%}{{ page.place }}§{%- endif -%}
+          {%- if page.type and page.type != "" -%}{{ page.type }}§{%- endif -%}
+          {%- if page.runtime and page.runtime != "" -%}{{ page.runtime }}§{%- endif -%}
+        {%- endcapture -%}
+        {%- assign cap = cap_raw | split: "§" %}
+        <p class="caption">{% for c in cap %}<span class="ci">{% unless forloop.first %}<span class="dot">·</span>{% endunless %}{{ c }}</span> {% endfor %}</p>
       </div>
 
       <!-- 3) MAIN IMAGE -->

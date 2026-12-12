@@ -28,19 +28,31 @@ content:
         label: 제목
         type: string
         required: true
-      - name: client
-        label: CLIENT
+      - name: title_en
+        label: 영문 제목
         type: string
-        description: 비워두면 '-' 로 표시돼요
+        description: 제목 아래 회색 작은 글씨로 나와요 (대문자로 표시). 비워두면 안 나와요
+      - name: client
+        label: 클라이언트
+        type: string
+        description: 비워두면 캡션에서 빠져요
       - name: year
-        label: DATE (연도)
+        label: 연도
         type: string
         required: true
         description: 예) 2026
       - name: type
-        label: TYPE
+        label: 형식
         type: string
-        description: 예) MEDIA FACADE, MEDIA ART
+        description: 예) LED미디어월, 프로젝션 매핑
+      - name: place
+        label: 장소
+        type: string
+        description: 예) 전주팔복예술공장 D-CUBE
+      - name: runtime
+        label: 러닝타임
+        type: string
+        description: 예) 9분
       - name: youtube
         label: 유튜브 링크
         type: string
