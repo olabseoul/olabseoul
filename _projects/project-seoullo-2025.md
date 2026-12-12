@@ -3,7 +3,7 @@ slug: seoullo
 title: 2025 서울로미디어캔버스 'NATURE PROJECT'
 client: 서울시
 year: "2025"
-type: LED MEDAI WALL
+type: LED MEDIA WALL
 place: 서울로미디어캔버스
 runtime: 1분
 hero: /images/projects_seoullo_2025_1.png
