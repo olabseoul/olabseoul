@@ -1,8 +1,6 @@
 ---
 slug: manbal
 title: 충주본색X정동극장 청년작가 특별전시
-  Chungju Bonsaek × National Jeongdong Theater — Young Artists Special
-  Exhibition
 client: 충주문화관광재단, 국립정동극장 청춘만발
 year: "2026"
 type: MEDIA ART
